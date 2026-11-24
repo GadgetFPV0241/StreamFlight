@@ -1,5 +1,5 @@
 {
-  "latestVersion": "3.1.8",
+  "latestVersion": "3.1.9",
   "downloadUrl": "https://gadgetfpv.co.uk/streamflight/",
-  "releaseNotes": "StreamFlight 3.1.8 fixes missing Landing Rate Browser Source graphics in OBS."
+  "releaseNotes": "Adds Round Robin Flights, MSFS parking stand detection, improved Twitch announcements and multi-leg flight handling."
 }
