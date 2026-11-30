@@ -1,5 +1,5 @@
 {
-  "latestVersion": "3.1.9",
+  "latestVersion": "3.1.10",
   "downloadUrl": "https://gadgetfpv.co.uk/streamflight/",
-  "releaseNotes": "Adds Round Robin Flights, MSFS parking stand detection, improved Twitch announcements and multi-leg flight handling."
+  "releaseNotes": "Adds interactive cabin layouts, onboard meal, snack and drinks services, in-flight entertainment, subscriber seat selection, optional in-flight check-in, and improved settings persistence and Twitch authentication."
 }
