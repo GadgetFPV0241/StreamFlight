@@ -1,5 +1,5 @@
 {
-  "latestVersion": "3.1.10",
+  "latestVersion": "3.2.0",
   "downloadUrl": "https://gadgetfpv.co.uk/streamflight/",
-  "releaseNotes": "Adds interactive cabin layouts, onboard passenger services, in-flight entertainment, seat selection and improved settings persistence. IMPORTANT: Existing Twitch users must disconnect and reconnect to StreamFlight Live once after upgrading."
+  "releaseNotes": "Introducing GroundComms - voice-controlled GSX Pro ground services and pushback operations for MSFS 2020 and 2024, featuring offline speech recognition and push-to-talk support."
 }
